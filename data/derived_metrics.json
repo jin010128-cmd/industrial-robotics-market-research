@@ -1,0 +1,18 @@
+{
+  "2025_volume_ratio": 11.8,
+  "china_2021_25_cagr": 0.07186020280751926,
+  "korea_2021_25_cagr": -0.008826729728135807,
+  "china_2025_yoy_from_rounded": 0.19999999999999996,
+  "korea_2025_yoy_from_rounded": -0.019607843137254943,
+  "density_ratio": 5.523316062176166,
+  "top3_share": 0.7175141242937852,
+  "top3_increment": 59200,
+  "total_increment": 59000,
+  "other_increment": -200,
+  "local24_est": 168150.0,
+  "local25": 195000.0,
+  "foreign24_est": 126850.0,
+  "foreign25_est": 159000.0,
+  "scenario_2029_5pct": 430289.2125000001,
+  "scenario_2029_10pct": 518291.40000000014
+}

@@ -1,0 +1,40 @@
+metric,year,geography,segment,value,unit,source_id,note
+install,2021,China,All,268195,robots,S01,Initial vintage; exact as published
+install,2021,South Korea,All,31083,robots,S01,Initial vintage; exact as published
+install,2022,China,All,290144,robots,S03,Revised in WR2024; originally 290258 in S02
+install,2022,South Korea,All,31716,robots,S02,Initial vintage
+install,2023,China,All,276288,robots,S03,Initial vintage
+install,2023,South Korea,All,31444,robots,S03,Initial vintage
+install,2024,China,All,295000,robots,S04,Rounded press release
+install,2024,South Korea,All,30600,robots,S04,Rounded press release
+install,2025,China,All,354000,robots,S05,Rounded press release
+install,2025,South Korea,All,30000,robots,S05,Rounded press release
+global_share,2024,China,All,54,percent,S04,Reported rounded share
+global_share,2025,China,All,59,percent,S05,Reported rounded share
+local_share,2023,China,All,47,percent,S03,Chinese supplier share of China installations
+local_share,2024,China,All,57,percent,S04,Rounded percentage
+local_share,2025,China,All,55,percent,S05,Rounded percentage
+local_install,2025,China,All,195000,robots,S05,Rounded count
+density,2025,China,All,193,robots per 10000 workers,S08,Employment base from China National Economic Census
+density,2025,South Korea,All,1066,robots per 10000 workers,S08,Same release as China
+density,2025,World,All,152,robots per 10000 workers,S08,Same release as China
+local_share_segment,2024,China,Metal & machinery,85,percent,S09,Chinese suppliers share of segment installations
+local_share_segment,2024,China,Electronics,59,percent,S09,Chinese suppliers share of segment installations
+sector_install,2024,China,Electronics,83000,robots,S11,IFR via KOTRA; rounded; IFR S18 82993
+sector_install,2024,China,Automotive,57200,robots,S11,IFR via KOTRA; rounded
+sector_install,2024,China,Metal & machinery,54600,robots,S11,IFR via KOTRA; rounded; IFR S18 54633
+sector_install,2025,China,Electronics,96400,robots,S07,Rounded
+sector_install,2025,China,Automotive,78900,robots,S07,Rounded
+sector_install,2025,China,Metal & machinery,78700,robots,S07,Rounded
+production,2025,China,All,773000,sets,S10,Industrial enterprises above designated size; not installs
+production_growth,2025,China,All,28,percent,S10,NBS reported comparable-basis growth
+industry_revenue,2024,South Korea,Broad robotics,6169500000000,KRW,S12,Includes broader robotics; not industrial demand revenue
+reported_yoy,2025,China,All,20,percent,S05,Publisher rate
+reported_yoy,2025,South Korea,All,-1,percent,S05,IFR reported rate; rounded unit counts imply -2%
+reported_yoy,2025,China,Local suppliers,15,percent,S07,Publisher rate
+reported_yoy,2025,China,Foreign suppliers,27,percent,S07,Publisher rate
+reported_yoy,2025,China,Food & beverage,-37,percent,S07,Publisher rate; no exact volume used
+reported_yoy,2025,China,Textiles & apparel,-92,percent,S07,Publisher rate; no exact volume used
+cobot_share,2025,World,All,11,percent,S17,Global share; not Korea share
+outlook_low,2029,China,All,5,percent annually,S07,"IFR average growth range; scenario, not actual"
+outlook_high,2029,China,All,10,percent annually,S07,"IFR average growth range; scenario, not actual"

@@ -1,0 +1,5 @@
+vendor,base_country,positioning,application,source_id,research_question
+ESTUN,China,"Industrial robots, control, integrated solutions","Welding, handling, assembly",S13,Investigate installed-base service and process kits
+Inovance,China,SCARA / industrial automation,"Precision assembly, handling, battery and electronics",S14,Investigate assembly cell throughput and integration
+Doosan Robotics,South Korea,Collaborative robots,"Flexible welding, metal processing",S15,"Investigate changeover, safety validation and integrator support"
+HD Hyundai Robotics,South Korea,High-payload industrial arms,Spot welding and high-volume handling,S16,"Investigate auto program timing, uptime and service"
