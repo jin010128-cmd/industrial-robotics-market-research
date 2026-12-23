@@ -1,0 +1,14 @@
+metric,year,value,unit,source_id,note
+Electronics installations/sales,2025,11699,units,S19,KIET IFR-derived sector sales; not full sector breakdown
+Electronics installations/sales,2016,29282,units,S19,Same sector; historical published comparison
+Semiconductor cleanroom robot sales,2025,4273,units,S19,Application subset; do not sum with electronics
+Cleanroom sales CAGR since 2020,2025,15.1,percent,S19,Reported
+Metal industry sales YoY,2025,22,percent,S19,Reported
+Projected operational stock,2026,407000,units,S19,KIET cites IFR; 12-year assumed service life
+Projected operational stock,2029,382000,units,S19,"Not actual; stock, not annual sales"
+Projected annual sales,2029,32000,units,S19,Rounded IFR projection cited by KIET
+Robot production,2025,24406,units,S19,"Production, not installations"
+Robot exports,2025,7234,units,S19,Trade flow
+Import share of domestic sales,2025,43.2,percent,S19,KIET IFR-derived
+Robot density excl. auto,2025,882,per 10000 employees,S19,Separate denominator; do not compare with national totals
+Auto robot density,2025,2812,per 10000 employees,S19,Sector density

@@ -1,51 +1,45 @@
-# China and South Korea Industrial Robot Markets
+# China & South Korea Industrial Robotics Market Intelligence
+**Jin Ting · Version 2.0 · 24 December 2026**
 
-Market briefing on industrial robot demand in China and South Korea, 2021–2025, with an outlook to 2029: installations, robot density, customer industries and supplier mix. Based on public sources in English, Chinese and Korean.
+Independent market study of industrial robot demand in China and South Korea, built from public sources (IFR, KIET, NBS, KOTRA, vendor documentation), with scenario forecasts, an opportunity screen, cell-level payback economics and a primary research plan.
 
-**Report:** [China_South_Korea_Industrial_Robotics_Market_EN.pdf](report/China_South_Korea_Industrial_Robotics_Market_EN.pdf) (6 pages)
+## Decision in brief
+China is a scale and incremental-demand market, while Korea warrants a different installed-base and high-value process research approach. China recorded approximately 354k new installations in 2025, Korea 30k. The most recent comparable density release places Korea at 1,066 and China at 193 robots per 10,000 manufacturing employees; do not compare with older publication vintages without restatement.
 
-## Key findings
+The three largest Chinese customer industries account for 71.8% of units. Electronics has scale; metal/machinery and automotive contributed most of the incremental volume. Korea's KIET research adds sector and application evidence: broad electronics robot sales declined over the longer period while cleanroom applications show growth. Replacement, service and qualification-led opportunities need primary validation.
 
-| | China | South Korea |
-| --- | --- | --- |
-| Installations, 2025 | 354,000 (+20%), 59% of world total | 30,000 (−1%), fourth-largest market |
-| 2021–25 growth (CAGR) | +7.2% a year | −0.9% a year |
-| Robot density, 2025 | 193 per 10,000 employees | 1,066 per 10,000 employees |
+## Read first
+[Ten-page English market intelligence report](report/China_Korea_Industrial_Robotics_Market_Intelligence_V2.pdf)
 
-- **China is where the volume is.** Its 2025 increase alone (about 59,000 units) was roughly twice Korea's whole market.
-- **China's growth was narrow.** Electronics, automotive and metal & machinery took 72% of 2025 installations and all of the net increase; other industries were flat in aggregate and volatile (food & beverage −37%, textiles −92%).
-- **Korea is a mature, high-density market.** Installations have moved sideways at about 31,000 a year since 2019; demand depends on replacement, upgrades and new automotive programmes.
-- **Localisation in China has paused, not reversed.** Chinese suppliers held 55% in 2025 (57% in 2024), while foreign suppliers grew faster (+27% vs +15%). Chinese brands supplied 85% of metal & machinery installations in 2024 but 59% in electronics.
-- **Outlook.** IFR's 5–10% annual growth range puts China at 430,000–520,000 installations a year by 2029.
+![Market and forecast scenarios](charts/dual_scenario.png)
+![Application screening](charts/opportunity.png)
 
-![Installations](charts/installations.png)
-![Robot density](charts/density.png)
-![China customer industries](charts/sectors.png)
-![Supplier mix](charts/suppliers.png)
-![China outlook](charts/scenario.png)
+## Data and analysis
+| File | Purpose |
+|---|---|
+| data/market_data.csv | 39 original public-source observations, with year, units, source and notes |
+| data/source_register.csv | 21 source records, including updated KIET and vendor evidence |
+| data/korea_evidence.csv | 13 supplemental Korean observations (actuals, reported growth or conditional projections explicitly labeled) |
+| data/installations.csv | Historical rounded installation series |
+| data/sector_calculations.csv | China customer-industry shares and increments |
+| data/scenario_build.csv | Two-country three-case annual installation scenarios 2025–29 |
+| data/opportunity_screen.csv | Six application hypotheses, explicit scores, source IDs, alternative weights and validation tests |
+| data/cell_economics.csv | Illustrative cell-level payback economics; not market pricing or observed returns |
+| research/Expert_Interview_Guide.md | Proposed primary interview protocol, not actual interview evidence |
+| research/Interview_Capture_Template.csv | Blank research capture template |
+| research/Decision_Validation_Plan.csv | Hypothesis-to-evidence-to-decision plan |
 
-## Files
-
-| File | Content |
-| --- | --- |
-| `report/` | Six-page English briefing |
-| `data/Industrial_Robotics_Market_Data.xlsx` | Source data, linked calculations, supplier table and source register |
-| `data/research_data.json` | All observations with source IDs (input to the script) |
-| `data/*.csv` | Observations, derived tables and source register exported by the script |
-| `analysis/analyze.py` | Checks the data, computes all derived figures and rebuilds the charts |
+CSV files can be opened in Excel. Scenario and other calculation logic is reproducible with Python, rather than embedded workbook formulas.
 
 ## Reproduce
-
+Python 3.10+:
 ```bash
 pip install -r requirements.txt
-python analysis/analyze.py
+python analysis/analyze_v1.py
+python analysis/expand.py
+python report/build_report.py
 ```
+The PDF builder uses reportlab with DejaVu Sans fonts (path set in `report/build_report.py`). The analysis scripts rebuild charts and calculated tables. Sources are manually transcribed; this is not automated live data collection. External source register retains the original URLs and reporting vintages.
 
-The script checks for duplicate observations and unknown source IDs, then recomputes the growth rates, shares, supplier split and 2029 scenarios and redraws the five charts.
-
-## Method notes
-
-- Installations (IFR) are the main measure for comparing the two markets. Production (China NBS) and Korea's broader robotics industry revenue measure different things and are not mixed with installations.
-- Robot density is compared only within one IFR release, because China's employment base changed between releases.
-- 2024–25 IFR figures are rounded; derived values are shown only to the precision the inputs support. Missing data, such as Korean installations by industry, is left blank rather than estimated.
-- Supplier positioning is taken from company materials. The 2029 range is a scenario based on IFR's growth range, not an independent forecast. No primary interviews were conducted.
+## Source and assumptions
+Core: IFR World Robotics 2026 (S05, S07, S08); KIET's December 2026 Korean industry analysis (S19). Vendor catalogs/product pages support positioning only. Installation, operational stock, production, trade flows and revenue are separate metrics. Korea's base scenario is a smooth calibration to the 32k 2029 projection reported by KIET, not official annual forecasts. China base uses the midpoint of IFR's 5–10% outlook; other case inputs labeled. Opportunity weights are heuristic, not quantitative market estimates. Cell economics are explicitly illustrative and not verified supplier quotes. Primary interviews are proposed in `research/`, not yet conducted.

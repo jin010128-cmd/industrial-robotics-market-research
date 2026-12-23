@@ -1,0 +1,7 @@
+market,application,scale_1to5,momentum_1to5,solution_fit_1to5,evidence_1to5,weighted_score,fit_weighted_sensitivity,source_ids,rationale,validation
+China,Metalworking/welding,5,5,4,3,4.5,4.15,S07;S13;S16,Fast growth + modular cell opportunity,"Integrator backlog, realized installation timing, pilot economics"
+China,Electronics assembly,5,4,4,4,4.35,4.2,S07;S14,Largest customer sector; precise handling,"Process-level demand, equipment interface, yield"
+China,Automotive body shop,5,4,3,4,4.15,3.85,S07;S16,Large installed volume; project-dependent,"OEM launch pipeline, RFQ and SOP dates"
+South Korea,Installed-base upgrade/service,4,4,4,3,3.85,3.75,S08;S19,Mature stock; 12-year model suggests retirement pressure,"Actual age distribution, paid service attach, replacement intent"
+South Korea,Semiconductor cleanroom,3,5,3,4,3.75,3.65,S19,"4,273 units; reported 15.1% CAGR","Cleanroom qualification, OEM-approved vendors, process demand"
+South Korea,Automotive expansion,3,3,3,3,3.0,3.0,S05;S19,New investments may lift demand in 2027-28,"Capex approvals, project timing, supplier nomination"

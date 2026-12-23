@@ -1,0 +1,4 @@
+case,gross_avoidable_hours_per_year,loaded_cost_CNY_per_hour,realization_fraction,scrap_savings_CNY_year,recurring_cost_CNY_year,installed_capex_CNY,net_annual_benefit_CNY,simple_payback_years
+Stress,1800,45,0.65,8000,24000,360000,36650.0,9.822646657571623
+Base,3200,55,0.8,20000,20000,300000,140800.0,2.1306818181818183
+Upside,4200,65,0.9,35000,18000,280000,262700.0,1.0658545869813476

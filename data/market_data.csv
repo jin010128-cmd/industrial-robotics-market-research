@@ -15,11 +15,11 @@ local_share,2023,China,All,47,percent,S03,Chinese supplier share of China instal
 local_share,2024,China,All,57,percent,S04,Rounded percentage
 local_share,2025,China,All,55,percent,S05,Rounded percentage
 local_install,2025,China,All,195000,robots,S05,Rounded count
-density,2025,China,All,193,robots per 10000 workers,S08,Employment base from China National Economic Census
-density,2025,South Korea,All,1066,robots per 10000 workers,S08,Same release as China
-density,2025,World,All,152,robots per 10000 workers,S08,Same release as China
-local_share_segment,2024,China,Metal & machinery,85,percent,S09,Chinese suppliers share of segment installations
-local_share_segment,2024,China,Electronics,59,percent,S09,Chinese suppliers share of segment installations
+density,2025,China,All,193,robots per 10000 workers,S08,NBS National Economic Census employment denominator
+density,2025,South Korea,All,1066,robots per 10000 workers,S08,Same publication year comparison
+density,2025,World,All,152,robots per 10000 workers,S08,Same publication year comparison
+density_old_vintage,2024,China,All,567,robots per 10000 workers,S09,Old publication; do not link into trend
+density_old_vintage,2024,South Korea,All,1220,robots per 10000 workers,S09,Old publication; not comparable without revised series
 sector_install,2024,China,Electronics,83000,robots,S11,IFR via KOTRA; rounded; IFR S18 82993
 sector_install,2024,China,Automotive,57200,robots,S11,IFR via KOTRA; rounded
 sector_install,2024,China,Metal & machinery,54600,robots,S11,IFR via KOTRA; rounded; IFR S18 54633
@@ -30,7 +30,7 @@ production,2025,China,All,773000,sets,S10,Industrial enterprises above designate
 production_growth,2025,China,All,28,percent,S10,NBS reported comparable-basis growth
 industry_revenue,2024,South Korea,Broad robotics,6169500000000,KRW,S12,Includes broader robotics; not industrial demand revenue
 reported_yoy,2025,China,All,20,percent,S05,Publisher rate
-reported_yoy,2025,South Korea,All,-1,percent,S05,IFR reported rate; rounded unit counts imply -2%
+reported_yoy,2025,South Korea,All,-1,percent,S05,Publisher rate; rounded cross-vintage endpoints imply -2%
 reported_yoy,2025,China,Local suppliers,15,percent,S07,Publisher rate
 reported_yoy,2025,China,Foreign suppliers,27,percent,S07,Publisher rate
 reported_yoy,2025,China,Food & beverage,-37,percent,S07,Publisher rate; no exact volume used

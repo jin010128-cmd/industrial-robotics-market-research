@@ -1,0 +1,31 @@
+country,case,year,annual_installations,constant_growth_assumption,status
+China,Stress,2025,354000.0,0.02,Actual rounded base
+China,Stress,2026,361080.0,0.02,Illustrative scenario
+China,Stress,2027,368301.6,0.02,Illustrative scenario
+China,Stress,2028,375667.63200000004,0.02,Illustrative scenario
+China,Stress,2029,383180.98464,0.02,Illustrative scenario
+China,Base,2025,354000.0,0.075,Actual rounded base
+China,Base,2026,380550.0,0.075,Illustrative scenario
+China,Base,2027,409091.24999999994,0.075,Illustrative scenario
+China,Base,2028,439773.09374999994,0.075,Illustrative scenario
+China,Base,2029,472756.07578124997,0.075,Illustrative scenario
+China,Upside,2025,354000.0,0.1,Actual rounded base
+China,Upside,2026,389400.00000000006,0.1,Illustrative scenario
+China,Upside,2027,428340.00000000006,0.1,Illustrative scenario
+China,Upside,2028,471174.0000000001,0.1,Illustrative scenario
+China,Upside,2029,518291.40000000014,0.1,Illustrative scenario
+South Korea,Stress,2025,30000.0,-0.02,Actual rounded base
+South Korea,Stress,2026,29400.0,-0.02,Illustrative scenario
+South Korea,Stress,2027,28811.999999999996,-0.02,Illustrative scenario
+South Korea,Stress,2028,28235.76,-0.02,Illustrative scenario
+South Korea,Stress,2029,27671.044799999996,-0.02,Illustrative scenario
+South Korea,Base,2025,30000.0,0.016265496309229466,Actual rounded base
+South Korea,Base,2026,30487.964889276886,0.016265496309229466,Illustrative scenario
+South Korea,Base,2027,30983.866769659333,0.016265496309229466,Illustrative scenario
+South Korea,Base,2028,31487.834740246886,0.016265496309229466,Illustrative scenario
+South Korea,Base,2029,32000.0,0.016265496309229466,Illustrative scenario
+South Korea,Upside,2025,30000.0,0.05,Actual rounded base
+South Korea,Upside,2026,31500.0,0.05,Illustrative scenario
+South Korea,Upside,2027,33075.0,0.05,Illustrative scenario
+South Korea,Upside,2028,34728.75000000001,0.05,Illustrative scenario
+South Korea,Upside,2029,36465.18750000001,0.05,Illustrative scenario

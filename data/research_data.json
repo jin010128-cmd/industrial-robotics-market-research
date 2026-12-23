@@ -1,592 +1,619 @@
 {
- "sources": [
-  [
-   "S01",
-   "IFR",
-   "World Robotics 2022 release",
-   "2022-10-13",
-   "EN",
-   "https://ifr.org/ifr-press-releases/news/wr-report-all-time-high-with-half-a-million-robots-installed",
-   "2021 installations; initial vintage"
+  "sources": [
+    [
+      "S01",
+      "IFR",
+      "World Robotics 2022 release",
+      "2022-10-13",
+      "EN",
+      "https://ifr.org/ifr-press-releases/news/wr-report-all-time-high-with-half-a-million-robots-installed",
+      "2021 installations; initial vintage"
+    ],
+    [
+      "S02",
+      "IFR",
+      "World Robotics 2023 release",
+      "2023-09",
+      "EN",
+      "https://ifr.org/news/world-robotics-2023-report-asia-ahead-of-europe-and-the-americas/1st",
+      "2022 installations; initial vintage"
+    ],
+    [
+      "S03",
+      "IFR",
+      "World Robotics 2024 release",
+      "2024-09-24",
+      "EN",
+      "https://ifr.org/ifr-press-releases/news/record-of-4-million-robots-working-in-factories-worldwide?country=164",
+      "2023 installations; revised China 2022 count; 2023 local supplier share"
+    ],
+    [
+      "S04",
+      "IFR",
+      "World Robotics 2025 release",
+      "2025-09-25",
+      "EN",
+      "https://ifr.org/news/global-robot-demand-in-factories-doubles-over-10-years/1st-",
+      "2024 installations; rounded; China supplier share"
+    ],
+    [
+      "S05",
+      "IFR",
+      "World Robotics 2026 release",
+      "2026-09-24",
+      "EN",
+      "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+      "2025 installations and outlook"
+    ],
+    [
+      "S06",
+      "IFR",
+      "China country release (Chinese)",
+      "2026-09-24",
+      "ZH",
+      "https://ifr.org/downloads/press_docs/CN-2026-SEP-24-IFR_Press_Release_WR-CHINA.pdf",
+      "China country release, Chinese edition"
+    ],
+    [
+      "S07",
+      "IFR",
+      "China country release (English)",
+      "2026-09-24",
+      "EN",
+      "https://ifr.org/downloads/press_docs/EN-2026-SEP-24-IFR_Press_Release_WR-CHINA.pdf",
+      "2025 customer industries; forecast range; supplier growth"
+    ],
+    [
+      "S08",
+      "IFR",
+      "Robot density 2025",
+      "2026-11-12",
+      "EN",
+      "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany",
+      "2025 density; China census employment denominator"
+    ],
+    [
+      "S09",
+      "IFR",
+      "Automation is a cornerstone of manufacturing",
+      "2025 (WR 2025 data)",
+      "EN",
+      "https://ifr.org/post/automation-is-a-cornerstone-of-modern-manufacturing?trk=public_post_comment-text",
+      "2024 published density; not comparable to new vintage"
+    ],
+    [
+      "S10",
+      "National Bureau of Statistics of China",
+      "2025 national statistical communiqué",
+      "2026-02-28",
+      "ZH",
+      "https://www.stats.gov.cn/sj/zxfbhjd/202602/t20260228_1962662.html",
+      "Industrial robot production; industrial enterprises above designated size"
+    ],
+    [
+      "S11",
+      "KOTRA",
+      "China industrial robot market shifts from volume to quality",
+      "2026",
+      "KO",
+      "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=180&SITE_NO=3&bbsSn=243&pNttSn=244428",
+      "2024 sector installations (IFR cited); production, sales definitions"
+    ],
+    [
+      "S12",
+      "Invest Korea (KOTRA)",
+      "Robotics industry overview",
+      "Undated; 2024 survey data",
+      "KO",
+      "https://www.investkorea.or.kr/ik-kr/cntnts/i-3021/web.do?clickArea=krmain00023",
+      "2024 Korean broader robotics industry revenue and sector context; search extract"
+    ],
+    [
+      "S13",
+      "ESTUN",
+      "Corporate business overview",
+      "Undated",
+      "ZH",
+      "https://www.estun.com/gywm/",
+      "Vendor product and solution positioning"
+    ],
+    [
+      "S14",
+      "Inovance",
+      "IR-S50 SCARA product",
+      "Undated",
+      "EN",
+      "https://www.inovance.com/global/content/details_815_577599.html",
+      "Vendor product positioning; 50kg payload"
+    ],
+    [
+      "S15",
+      "Doosan Robotics",
+      "Collaborative welding solutions",
+      "Undated",
+      "KO",
+      "https://www.doosanrobotics.com/kr/product-solutions/solution/process/welding/",
+      "Vendor cobot application positioning"
+    ],
+    [
+      "S16",
+      "HD Hyundai Robotics",
+      "HDR220-26 industrial robot",
+      "Undated",
+      "EN",
+      "https://www.hd-hyundairobotics.com/en/biz/product/detail/101",
+      "Vendor high-payload spot welding positioning"
+    ],
+    [
+      "S17",
+      "IFR",
+      "World Robotics 2026 market presentation",
+      "2026-09-24",
+      "EN",
+      "https://ifr.org/downloads/press_docs/Market_Presentation_WR_Press_Conference_2026.pdf",
+      "Global cobot share, outlook and industrial context"
+    ],
+    [
+      "S18",
+      "IFR",
+      "World Robotics 2025 market presentation",
+      "2025-09-25",
+      "EN",
+      "https://ifr.org/downloads/press_docs/PressConference2025_presentation.pdf",
+      "2024 industry count cross-check; p17"
+    ],
+    [
+      "S19",
+      "KIET",
+      "IFR 2026 data: global robotics industry, manufacturing robots",
+      "2026-12",
+      "KO",
+      "https://en.kiet.re.kr/research/tpcView?portal_menu=001001003&tpc_no=16",
+      "Korea sector sales, replacement outlook, stock projections, import share; IFR-derived analysis"
+    ],
+    [
+      "S20",
+      "ESTUN",
+      "ER series industrial robots catalog",
+      "2022 catalog URL",
+      "EN",
+      "https://en.estun.com/static/upload/file/20220627/1656322846971166.pdf",
+      "Product portfolio payload range, welding and handling applications"
+    ],
+    [
+      "S21",
+      "HD Hyundai Robotics",
+      "HDR220-26A detailed specification",
+      "Undated",
+      "EN",
+      "https://www.hd-hyundairobotics.com/en/biz/product/detail/101",
+      "220kg payload, high-volume spot welding"
+    ]
   ],
-  [
-   "S02",
-   "IFR",
-   "World Robotics 2023 release",
-   "2023-09",
-   "EN",
-   "https://ifr.org/news/world-robotics-2023-report-asia-ahead-of-europe-and-the-americas/1st",
-   "2022 installations; initial vintage"
+  "rows": [
+    [
+      "install",
+      2021,
+      "China",
+      "All",
+      268195,
+      "robots",
+      "S01",
+      "Initial vintage; exact as published"
+    ],
+    [
+      "install",
+      2021,
+      "South Korea",
+      "All",
+      31083,
+      "robots",
+      "S01",
+      "Initial vintage; exact as published"
+    ],
+    [
+      "install",
+      2022,
+      "China",
+      "All",
+      290144,
+      "robots",
+      "S03",
+      "Revised in WR2024; originally 290258 in S02"
+    ],
+    [
+      "install",
+      2022,
+      "South Korea",
+      "All",
+      31716,
+      "robots",
+      "S02",
+      "Initial vintage"
+    ],
+    [
+      "install",
+      2023,
+      "China",
+      "All",
+      276288,
+      "robots",
+      "S03",
+      "Initial vintage"
+    ],
+    [
+      "install",
+      2023,
+      "South Korea",
+      "All",
+      31444,
+      "robots",
+      "S03",
+      "Initial vintage"
+    ],
+    [
+      "install",
+      2024,
+      "China",
+      "All",
+      295000,
+      "robots",
+      "S04",
+      "Rounded press release"
+    ],
+    [
+      "install",
+      2024,
+      "South Korea",
+      "All",
+      30600,
+      "robots",
+      "S04",
+      "Rounded press release"
+    ],
+    [
+      "install",
+      2025,
+      "China",
+      "All",
+      354000,
+      "robots",
+      "S05",
+      "Rounded press release"
+    ],
+    [
+      "install",
+      2025,
+      "South Korea",
+      "All",
+      30000,
+      "robots",
+      "S05",
+      "Rounded press release"
+    ],
+    [
+      "global_share",
+      2024,
+      "China",
+      "All",
+      54,
+      "percent",
+      "S04",
+      "Reported rounded share"
+    ],
+    [
+      "global_share",
+      2025,
+      "China",
+      "All",
+      59,
+      "percent",
+      "S05",
+      "Reported rounded share"
+    ],
+    [
+      "local_share",
+      2023,
+      "China",
+      "All",
+      47,
+      "percent",
+      "S03",
+      "Chinese supplier share of China installations"
+    ],
+    [
+      "local_share",
+      2024,
+      "China",
+      "All",
+      57,
+      "percent",
+      "S04",
+      "Rounded percentage"
+    ],
+    [
+      "local_share",
+      2025,
+      "China",
+      "All",
+      55,
+      "percent",
+      "S05",
+      "Rounded percentage"
+    ],
+    [
+      "local_install",
+      2025,
+      "China",
+      "All",
+      195000,
+      "robots",
+      "S05",
+      "Rounded count"
+    ],
+    [
+      "density",
+      2025,
+      "China",
+      "All",
+      193,
+      "robots per 10000 workers",
+      "S08",
+      "NBS National Economic Census employment denominator"
+    ],
+    [
+      "density",
+      2025,
+      "South Korea",
+      "All",
+      1066,
+      "robots per 10000 workers",
+      "S08",
+      "Same publication year comparison"
+    ],
+    [
+      "density",
+      2025,
+      "World",
+      "All",
+      152,
+      "robots per 10000 workers",
+      "S08",
+      "Same publication year comparison"
+    ],
+    [
+      "density_old_vintage",
+      2024,
+      "China",
+      "All",
+      567,
+      "robots per 10000 workers",
+      "S09",
+      "Old publication; do not link into trend"
+    ],
+    [
+      "density_old_vintage",
+      2024,
+      "South Korea",
+      "All",
+      1220,
+      "robots per 10000 workers",
+      "S09",
+      "Old publication; not comparable without revised series"
+    ],
+    [
+      "sector_install",
+      2024,
+      "China",
+      "Electronics",
+      83000,
+      "robots",
+      "S11",
+      "IFR via KOTRA; rounded; IFR S18 82993"
+    ],
+    [
+      "sector_install",
+      2024,
+      "China",
+      "Automotive",
+      57200,
+      "robots",
+      "S11",
+      "IFR via KOTRA; rounded"
+    ],
+    [
+      "sector_install",
+      2024,
+      "China",
+      "Metal & machinery",
+      54600,
+      "robots",
+      "S11",
+      "IFR via KOTRA; rounded; IFR S18 54633"
+    ],
+    [
+      "sector_install",
+      2025,
+      "China",
+      "Electronics",
+      96400,
+      "robots",
+      "S07",
+      "Rounded"
+    ],
+    [
+      "sector_install",
+      2025,
+      "China",
+      "Automotive",
+      78900,
+      "robots",
+      "S07",
+      "Rounded"
+    ],
+    [
+      "sector_install",
+      2025,
+      "China",
+      "Metal & machinery",
+      78700,
+      "robots",
+      "S07",
+      "Rounded"
+    ],
+    [
+      "production",
+      2025,
+      "China",
+      "All",
+      773000,
+      "sets",
+      "S10",
+      "Industrial enterprises above designated size; not installs"
+    ],
+    [
+      "production_growth",
+      2025,
+      "China",
+      "All",
+      28,
+      "percent",
+      "S10",
+      "NBS reported comparable-basis growth"
+    ],
+    [
+      "industry_revenue",
+      2024,
+      "South Korea",
+      "Broad robotics",
+      6169500000000,
+      "KRW",
+      "S12",
+      "Includes broader robotics; not industrial demand revenue"
+    ],
+    [
+      "reported_yoy",
+      2025,
+      "China",
+      "All",
+      20,
+      "percent",
+      "S05",
+      "Publisher rate"
+    ],
+    [
+      "reported_yoy",
+      2025,
+      "South Korea",
+      "All",
+      -1,
+      "percent",
+      "S05",
+      "Publisher rate; rounded cross-vintage endpoints imply -2%"
+    ],
+    [
+      "reported_yoy",
+      2025,
+      "China",
+      "Local suppliers",
+      15,
+      "percent",
+      "S07",
+      "Publisher rate"
+    ],
+    [
+      "reported_yoy",
+      2025,
+      "China",
+      "Foreign suppliers",
+      27,
+      "percent",
+      "S07",
+      "Publisher rate"
+    ],
+    [
+      "reported_yoy",
+      2025,
+      "China",
+      "Food & beverage",
+      -37,
+      "percent",
+      "S07",
+      "Publisher rate; no exact volume used"
+    ],
+    [
+      "reported_yoy",
+      2025,
+      "China",
+      "Textiles & apparel",
+      -92,
+      "percent",
+      "S07",
+      "Publisher rate; no exact volume used"
+    ],
+    [
+      "cobot_share",
+      2025,
+      "World",
+      "All",
+      11,
+      "percent",
+      "S17",
+      "Global share; not Korea share"
+    ],
+    [
+      "outlook_low",
+      2029,
+      "China",
+      "All",
+      5,
+      "percent annually",
+      "S07",
+      "IFR average growth range; scenario, not actual"
+    ],
+    [
+      "outlook_high",
+      2029,
+      "China",
+      "All",
+      10,
+      "percent annually",
+      "S07",
+      "IFR average growth range; scenario, not actual"
+    ]
   ],
-  [
-   "S03",
-   "IFR",
-   "World Robotics 2024 release",
-   "2024-09-24",
-   "EN",
-   "https://ifr.org/ifr-press-releases/news/record-of-4-million-robots-working-in-factories-worldwide?country=164",
-   "2023 installations; revised China 2022 count; 2023 local supplier share"
-  ],
-  [
-   "S04",
-   "IFR",
-   "World Robotics 2025 release",
-   "2025-09-25",
-   "EN",
-   "https://ifr.org/news/global-robot-demand-in-factories-doubles-over-10-years/1st-",
-   "2024 installations; rounded; China supplier share"
-  ],
-  [
-   "S05",
-   "IFR",
-   "World Robotics 2026 release",
-   "2026-09-24",
-   "EN",
-   "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
-   "2025 installations and outlook"
-  ],
-  [
-   "S06",
-   "IFR",
-   "China country release (Chinese)",
-   "2026-09-24",
-   "ZH",
-   "https://ifr.org/downloads/press_docs/CN-2026-SEP-24-IFR_Press_Release_WR-CHINA.pdf",
-   "China country release, Chinese edition"
-  ],
-  [
-   "S07",
-   "IFR",
-   "China country release (English)",
-   "2026-09-24",
-   "EN",
-   "https://ifr.org/downloads/press_docs/EN-2026-SEP-24-IFR_Press_Release_WR-CHINA.pdf",
-   "2025 customer industries; forecast range; supplier growth"
-  ],
-  [
-   "S08",
-   "IFR",
-   "Robot density 2025",
-   "2026-11-12",
-   "EN",
-   "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany",
-   "2025 density; China census employment denominator"
-  ],
-  [
-   "S09",
-   "IFR",
-   "China makes AI-powered robots core of national strategy",
-   "2026",
-   "EN",
-   "https://ifr.org/news/china-makes-ai-powered-robots-core-of-national-strategy/",
-   "Chinese supplier share by customer industry (2024)"
-  ],
-  [
-   "S10",
-   "National Bureau of Statistics of China",
-   "2025 national statistical communiqué",
-   "2026-02-28",
-   "ZH",
-   "https://www.stats.gov.cn/sj/zxfbhjd/202602/t20260228_1962662.html",
-   "Industrial robot production; industrial enterprises above designated size"
-  ],
-  [
-   "S11",
-   "KOTRA",
-   "China industrial robot market shifts from volume to quality",
-   "2026",
-   "KO",
-   "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=180&SITE_NO=3&bbsSn=243&pNttSn=244428",
-   "2024 sector installations (IFR cited); production, sales definitions"
-  ],
-  [
-   "S12",
-   "Invest Korea (KOTRA)",
-   "Robotics industry overview",
-   "Undated; 2024 survey data",
-   "KO",
-   "https://www.investkorea.or.kr/ik-kr/cntnts/i-3021/web.do?clickArea=krmain00023",
-   "2024 Korean broader robotics industry revenue and sector context; search extract"
-  ],
-  [
-   "S13",
-   "ESTUN",
-   "Corporate business overview",
-   "Undated",
-   "ZH",
-   "https://www.estun.com/gywm/",
-   "Vendor product and solution positioning"
-  ],
-  [
-   "S14",
-   "Inovance",
-   "IR-S50 SCARA product",
-   "Undated",
-   "EN",
-   "https://www.inovance.com/global/content/details_815_577599.html",
-   "Vendor product positioning; 50kg payload"
-  ],
-  [
-   "S15",
-   "Doosan Robotics",
-   "Collaborative welding solutions",
-   "Undated",
-   "KO",
-   "https://www.doosanrobotics.com/kr/product-solutions/solution/process/welding/",
-   "Vendor cobot application positioning"
-  ],
-  [
-   "S16",
-   "HD Hyundai Robotics",
-   "HDR220-26 industrial robot",
-   "Undated",
-   "EN",
-   "https://www.hd-hyundairobotics.com/en/biz/product/detail/101",
-   "Vendor high-payload spot welding positioning"
-  ],
-  [
-   "S17",
-   "IFR",
-   "World Robotics 2026 market presentation",
-   "2026-09-24",
-   "EN",
-   "https://ifr.org/downloads/press_docs/Market_Presentation_WR_Press_Conference_2026.pdf",
-   "Global cobot share, outlook and industrial context"
-  ],
-  [
-   "S18",
-   "IFR",
-   "World Robotics 2025 market presentation",
-   "2025-09-25",
-   "EN",
-   "https://ifr.org/downloads/press_docs/PressConference2025_presentation.pdf",
-   "2024 industry count cross-check; p17"
+  "comp": [
+    [
+      "ESTUN",
+      "China",
+      "Industrial robots, control, integrated solutions",
+      "Welding, handling, assembly",
+      "S13",
+      "Investigate installed-base service and process kits"
+    ],
+    [
+      "Inovance",
+      "China",
+      "SCARA / industrial automation",
+      "Precision assembly, handling, battery and electronics",
+      "S14",
+      "Investigate assembly cell throughput and integration"
+    ],
+    [
+      "Doosan Robotics",
+      "South Korea",
+      "Collaborative robots",
+      "Flexible welding, metal processing",
+      "S15",
+      "Investigate changeover, safety validation and integrator support"
+    ],
+    [
+      "HD Hyundai Robotics",
+      "South Korea",
+      "High-payload industrial arms",
+      "Spot welding and high-volume handling",
+      "S16",
+      "Investigate auto program timing, uptime and service"
+    ]
   ]
- ],
- "rows": [
-  [
-   "install",
-   2021,
-   "China",
-   "All",
-   268195,
-   "robots",
-   "S01",
-   "Initial vintage; exact as published"
-  ],
-  [
-   "install",
-   2021,
-   "South Korea",
-   "All",
-   31083,
-   "robots",
-   "S01",
-   "Initial vintage; exact as published"
-  ],
-  [
-   "install",
-   2022,
-   "China",
-   "All",
-   290144,
-   "robots",
-   "S03",
-   "Revised in WR2024; originally 290258 in S02"
-  ],
-  [
-   "install",
-   2022,
-   "South Korea",
-   "All",
-   31716,
-   "robots",
-   "S02",
-   "Initial vintage"
-  ],
-  [
-   "install",
-   2023,
-   "China",
-   "All",
-   276288,
-   "robots",
-   "S03",
-   "Initial vintage"
-  ],
-  [
-   "install",
-   2023,
-   "South Korea",
-   "All",
-   31444,
-   "robots",
-   "S03",
-   "Initial vintage"
-  ],
-  [
-   "install",
-   2024,
-   "China",
-   "All",
-   295000,
-   "robots",
-   "S04",
-   "Rounded press release"
-  ],
-  [
-   "install",
-   2024,
-   "South Korea",
-   "All",
-   30600,
-   "robots",
-   "S04",
-   "Rounded press release"
-  ],
-  [
-   "install",
-   2025,
-   "China",
-   "All",
-   354000,
-   "robots",
-   "S05",
-   "Rounded press release"
-  ],
-  [
-   "install",
-   2025,
-   "South Korea",
-   "All",
-   30000,
-   "robots",
-   "S05",
-   "Rounded press release"
-  ],
-  [
-   "global_share",
-   2024,
-   "China",
-   "All",
-   54,
-   "percent",
-   "S04",
-   "Reported rounded share"
-  ],
-  [
-   "global_share",
-   2025,
-   "China",
-   "All",
-   59,
-   "percent",
-   "S05",
-   "Reported rounded share"
-  ],
-  [
-   "local_share",
-   2023,
-   "China",
-   "All",
-   47,
-   "percent",
-   "S03",
-   "Chinese supplier share of China installations"
-  ],
-  [
-   "local_share",
-   2024,
-   "China",
-   "All",
-   57,
-   "percent",
-   "S04",
-   "Rounded percentage"
-  ],
-  [
-   "local_share",
-   2025,
-   "China",
-   "All",
-   55,
-   "percent",
-   "S05",
-   "Rounded percentage"
-  ],
-  [
-   "local_install",
-   2025,
-   "China",
-   "All",
-   195000,
-   "robots",
-   "S05",
-   "Rounded count"
-  ],
-  [
-   "density",
-   2025,
-   "China",
-   "All",
-   193,
-   "robots per 10000 workers",
-   "S08",
-   "Employment base from China National Economic Census"
-  ],
-  [
-   "density",
-   2025,
-   "South Korea",
-   "All",
-   1066,
-   "robots per 10000 workers",
-   "S08",
-   "Same release as China"
-  ],
-  [
-   "density",
-   2025,
-   "World",
-   "All",
-   152,
-   "robots per 10000 workers",
-   "S08",
-   "Same release as China"
-  ],
-  [
-   "local_share_segment",
-   2024,
-   "China",
-   "Metal & machinery",
-   85,
-   "percent",
-   "S09",
-   "Chinese suppliers share of segment installations"
-  ],
-  [
-   "local_share_segment",
-   2024,
-   "China",
-   "Electronics",
-   59,
-   "percent",
-   "S09",
-   "Chinese suppliers share of segment installations"
-  ],
-  [
-   "sector_install",
-   2024,
-   "China",
-   "Electronics",
-   83000,
-   "robots",
-   "S11",
-   "IFR via KOTRA; rounded; IFR S18 82993"
-  ],
-  [
-   "sector_install",
-   2024,
-   "China",
-   "Automotive",
-   57200,
-   "robots",
-   "S11",
-   "IFR via KOTRA; rounded"
-  ],
-  [
-   "sector_install",
-   2024,
-   "China",
-   "Metal & machinery",
-   54600,
-   "robots",
-   "S11",
-   "IFR via KOTRA; rounded; IFR S18 54633"
-  ],
-  [
-   "sector_install",
-   2025,
-   "China",
-   "Electronics",
-   96400,
-   "robots",
-   "S07",
-   "Rounded"
-  ],
-  [
-   "sector_install",
-   2025,
-   "China",
-   "Automotive",
-   78900,
-   "robots",
-   "S07",
-   "Rounded"
-  ],
-  [
-   "sector_install",
-   2025,
-   "China",
-   "Metal & machinery",
-   78700,
-   "robots",
-   "S07",
-   "Rounded"
-  ],
-  [
-   "production",
-   2025,
-   "China",
-   "All",
-   773000,
-   "sets",
-   "S10",
-   "Industrial enterprises above designated size; not installs"
-  ],
-  [
-   "production_growth",
-   2025,
-   "China",
-   "All",
-   28,
-   "percent",
-   "S10",
-   "NBS reported comparable-basis growth"
-  ],
-  [
-   "industry_revenue",
-   2024,
-   "South Korea",
-   "Broad robotics",
-   6169500000000,
-   "KRW",
-   "S12",
-   "Includes broader robotics; not industrial demand revenue"
-  ],
-  [
-   "reported_yoy",
-   2025,
-   "China",
-   "All",
-   20,
-   "percent",
-   "S05",
-   "Publisher rate"
-  ],
-  [
-   "reported_yoy",
-   2025,
-   "South Korea",
-   "All",
-   -1,
-   "percent",
-   "S05",
-   "IFR reported rate; rounded unit counts imply -2%"
-  ],
-  [
-   "reported_yoy",
-   2025,
-   "China",
-   "Local suppliers",
-   15,
-   "percent",
-   "S07",
-   "Publisher rate"
-  ],
-  [
-   "reported_yoy",
-   2025,
-   "China",
-   "Foreign suppliers",
-   27,
-   "percent",
-   "S07",
-   "Publisher rate"
-  ],
-  [
-   "reported_yoy",
-   2025,
-   "China",
-   "Food & beverage",
-   -37,
-   "percent",
-   "S07",
-   "Publisher rate; no exact volume used"
-  ],
-  [
-   "reported_yoy",
-   2025,
-   "China",
-   "Textiles & apparel",
-   -92,
-   "percent",
-   "S07",
-   "Publisher rate; no exact volume used"
-  ],
-  [
-   "cobot_share",
-   2025,
-   "World",
-   "All",
-   11,
-   "percent",
-   "S17",
-   "Global share; not Korea share"
-  ],
-  [
-   "outlook_low",
-   2029,
-   "China",
-   "All",
-   5,
-   "percent annually",
-   "S07",
-   "IFR average growth range; scenario, not actual"
-  ],
-  [
-   "outlook_high",
-   2029,
-   "China",
-   "All",
-   10,
-   "percent annually",
-   "S07",
-   "IFR average growth range; scenario, not actual"
-  ]
- ],
- "comp": [
-  [
-   "ESTUN",
-   "China",
-   "Industrial robots, control, integrated solutions",
-   "Welding, handling, assembly",
-   "S13",
-   "Investigate installed-base service and process kits"
-  ],
-  [
-   "Inovance",
-   "China",
-   "SCARA / industrial automation",
-   "Precision assembly, handling, battery and electronics",
-   "S14",
-   "Investigate assembly cell throughput and integration"
-  ],
-  [
-   "Doosan Robotics",
-   "South Korea",
-   "Collaborative robots",
-   "Flexible welding, metal processing",
-   "S15",
-   "Investigate changeover, safety validation and integrator support"
-  ],
-  [
-   "HD Hyundai Robotics",
-   "South Korea",
-   "High-payload industrial arms",
-   "Spot welding and high-volume handling",
-   "S16",
-   "Investigate auto program timing, uptime and service"
-  ]
- ]
 }
